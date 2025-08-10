@@ -1,13 +1,13 @@
 import java.util.*;
 
 public class TaskManager {
-    private static int id = 0;
+    private int id = 0;
 
     private final HashMap<Integer, Task> tasks = new HashMap<>();
     private final HashMap<Integer, Subtask> subtasks = new HashMap<>();
     private final HashMap<Integer, Epic> epics = new HashMap<>();
 
-    public int generateId() {
+    private int generateId() {
         return ++id;
     }
 
@@ -178,7 +178,7 @@ public class TaskManager {
                 }
             }
         } else {
-            System.out.println("Ненайдено");
+            System.out.println("Не найдено");
         }
     }
     public List<Subtask> getAllSubtasksByEpicId(int id) {

@@ -8,8 +8,8 @@ public class Main {
 
         System.out.println("Задачи");
 
-        manager.createTask(new Task("Сдать модуль по Java до 29.03.2024", "Task-1", Status.NEW));
-        manager.createTask(new Task("Оправить письмо бабушке", "Task-2", Status.NEW));
+        manager.createTask(new Task("Сдать модуль по Java", "Task-1", Status.NEW));
+        manager.createTask(new Task("Дважды изучить теорию нового модуля", "Task-2", Status.NEW));
         manager.printTasks();
         System.out.println("Показать задания");
         List<Task> taskList = manager.getAllTasks();
