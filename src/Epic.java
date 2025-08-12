@@ -11,7 +11,7 @@ public class Epic extends Task {
         super(title, description, status);
     }
     public Epic(int id, String title, String description, Status status) {
-        super(id, title, description, null);
+        super(id, title, description, status);
         subtaskId = new ArrayList<>();
         this.status = status;
     }
@@ -25,10 +25,10 @@ public class Epic extends Task {
     @Override
     public String toString() {
         return "Epic{" +
-                ", taskID= " + id +
-                ", title= '" + title + '\'' +
-                ", description= '" + description + '\'' +
-                ", status= " + status +
+                ", taskID= " + getId() +
+                ", title= '" + getTitle() + '\'' +
+                ", description= '" + getDescription() + '\'' +
+                ", status= " + getStatus() +
                 '}' + '\n';
     }
 }

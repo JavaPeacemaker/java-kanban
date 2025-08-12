@@ -181,6 +181,7 @@ public class TaskManager {
             System.out.println("Не найдено");
         }
     }
+
     public List<Subtask> getAllSubtasksByEpicId(int id) {
         if (epics.containsKey(id)) {
             List<Subtask> subtasksNew = new ArrayList<>();
